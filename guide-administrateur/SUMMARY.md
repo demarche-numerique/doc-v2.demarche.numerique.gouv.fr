@@ -44,6 +44,7 @@
 * [Configurer un accusé de lecture](configuration-dune-demarche/config-accuse-lecture.md)
 * [Gérer les labels](configuration-dune-demarche/labels.md)
 * [Gérer les prises de rendez-vous](configuration-dune-demarche/rdv.md)
+* [Configurer les jetons API](configuration-dune-demarche/jetons-api.md)
 
 ## Publication d'une démarche
 
